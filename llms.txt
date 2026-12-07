@@ -1,0 +1,19 @@
+# nonprofit-document-bundle-python
+
+> A typed Python service for merging, splitting, and queueing nonprofit document bundles.
+
+## What this repository proves
+
+User outcome: A small typed workflow that keeps a merged nonprofit bundle addressable and queueable.
+Use case: nonprofit document workflow
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url = "https://api.infrai.cc/v1"`
+
+Infrai capabilities used: pdf.merge, pdf.split, queue.publish
+Runnable entry points: see README.md
+Verification sources: `tests/test_bundle_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
